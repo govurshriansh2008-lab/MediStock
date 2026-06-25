@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediStock - Sri Venkateshwara Medical Shop Management</title>
+
+  <!-- Font and Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Cashfree Web Drop-in SDK -->
+  <script src="https://sdk.cashfree.com/js/v3/cashfree.js"></script>
+
+  <!-- Firebase Cloud Database -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/9.22.0/firebase-app.js";
+    import { getFirestore, collection, addDoc, getDocs } from "https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore.js";
+    
+    const firebaseConfig = {
+      apiKey: "AIzaSyAmgvwpFRbkopN5R50ouSpbb0gRL88CpYA",
+      authDomain: "medistock-48943.firebaseapp.com",
+      projectId: "medistock-48943",
+      storageBucket: "medistock-48943.firebasestorage.app",
+      messagingSenderId: "166826875541",
+      appId: "1:166826875541:web:86fb27abe8a16db6c1599c",
+      measurementId: "G-WNCZEVBC96"
+    };
+    
+    const app = initializeApp(firebaseConfig);
+    window.db = getFirestore(app);
+    window.firestoreUtils = { addDoc, collection, getDocs };
+    console.log("Firebase Cloud Database Initialized Successfully!");
+  </script>
+
+  <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+
+  <!-- Root Viewport -->
+  <div id="app"></div>
+
+  <!-- Toast Container -->
+  <div id="toast-container"></div>
+
+  <script src="./index.js" defer></script>
+</body>
+
+</html>

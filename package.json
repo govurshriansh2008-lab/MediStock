@@ -1,0 +1,43 @@
+{
+  "name": "medistock",
+  "version": "1.0.0",
+  "description": "MediStock Medical Shop Management System",
+  "author": "Venkatesh Prasad",
+  "homepage": "https://github.com/govur/MediStock-Desktop",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron": "^31.7.7",
+    "electron-builder": "^26.15.3"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "razorpay": "^2.9.6"
+  },
+  "build": {
+    "appId": "com.medistock.app",
+    "productName": "MediStock",
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "directories": {
+      "output": "dist"
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "govur",
+      "repo": "MediStock-Desktop"
+    }
+  }
+}
